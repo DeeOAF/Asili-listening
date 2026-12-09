@@ -9,11 +9,6 @@
       "source": "/work-planning",
       "destination": "/work-planning/",
       "permanent": false
-    },
-    {
-      "source": "/gl-app",
-      "destination": "/gl-app/",
-      "permanent": false
     }
   ],
   "rewrites": [
@@ -45,19 +40,6 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/gl-app/sw.js",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        },
-        {
-          "key": "Service-Worker-Allowed",
-          "value": "/gl-app/"
         }
       ]
     }

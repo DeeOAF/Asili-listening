@@ -1,0 +1,18 @@
+{
+  "_label": "FICTIONAL FIXTURE weekly plans, standing in for the TA workplanning engine. dueDay: 0 = Monday of the requested week.",
+  "plans": {
+    "gl-001": [
+      { "id": "p-1", "taskType": "farm_visit", "task": { "sw": "Tembelea wakulima wanaohitaji kutembelewa", "en": "Visit the farmers who need a visit" }, "farmerIds": ["m-103", "m-105"], "dueDay": 3, "weight": 3 },
+      { "id": "p-2", "taskType": "group_meeting", "task": { "sw": "Fanya mkutano wa kikundi", "en": "Hold a group meeting" }, "farmerIds": "all", "dueDay": 2, "weight": 2 },
+      { "id": "p-3", "taskType": "repayment_followup", "task": { "sw": "Wakumbushe wakulima kuhusu marejesho", "en": "Remind farmers about repayment" }, "farmerIds": ["m-102", "m-105", "m-103"], "dueDay": 4, "weight": 2 },
+      { "id": "p-4", "taskType": "demo_plot_photo", "task": { "sw": "Piga picha ya shamba la maonyesho", "en": "Take a photo of your demo plot" }, "farmerIds": [], "dueDay": 4, "weight": 1 }
+    ],
+    "gl-002": [
+      { "id": "p-21", "taskType": "farm_visit", "task": { "sw": "Mtembelee Mkulima Kumi", "en": "Visit Mkulima Kumi" }, "farmerIds": ["m-202"], "dueDay": 1, "weight": 3 },
+      { "id": "p-22", "taskType": "group_meeting", "task": { "sw": "Fanya mkutano wa kikundi", "en": "Hold a group meeting" }, "farmerIds": "all", "dueDay": 3, "weight": 2 }
+    ],
+    "gl-003": [
+      { "id": "p-31", "taskType": "training_session", "task": { "sw": "Fundisha kikundi somo la wiki hii", "en": "Teach the group this week's lesson" }, "farmerIds": "all", "dueDay": 2, "weight": 2 }
+    ]
+  }
+}

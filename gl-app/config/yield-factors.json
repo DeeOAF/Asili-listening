@@ -1,0 +1,17 @@
+{
+  "_label": "FICTIONAL FIXTURE VALUES. NOT REAL YIELD FACTORS. Indicators are due 18 December 2026; replace this whole file then.",
+  "version": "fixture-0.1",
+  "lookup_order": "region+variety, region default, variety, crop default",
+  "crops": {
+    "maize":     { "unit": "bag_90kg", "harvests": 1, "rangePct": 0.25, "perAcre": 10,
+                   "varieties": { "Sample variety A": 11, "Sample variety B": 9 },
+                   "regions": { "Region North": { "perAcre": 12, "varieties": { "Sample variety A": 13 } } } },
+    "beans":     { "unit": "kg", "harvests": 1, "rangePct": 0.3, "perAcre": 300, "varieties": { "Sample variety C": 320 } },
+    "soyabean":  { "unit": "kg", "harvests": 1, "rangePct": 0.3, "perAcre": 400 },
+    "sunflower": { "unit": "kg", "harvests": 1, "rangePct": 0.3, "perAcre": 350 },
+    "chia":      { "unit": "kg", "harvests": 1, "rangePct": 0.35, "perAcre": 200 },
+    "groundnuts":{ "unit": "kg", "harvests": 1, "rangePct": 0.3, "perAcre": 380 },
+    "chilli":    { "unit": "kg_dried", "harvests": 3, "harvestShares": [0.4, 0.35, 0.25], "rangePct": 0.35, "perAcre": 250,
+                   "varieties": { "Sample variety D": 270 } }
+  }
+}

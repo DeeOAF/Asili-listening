@@ -1,0 +1,1746 @@
+{
+ "_label": "PLACEHOLDER CONTENT PACKAGE for development. No agronomy here: the learning system will supply approved lessons, stages and tests.",
+ "version": "fixture-content-0.1",
+ "crops": [
+  {
+   "id": "maize",
+   "name": {
+    "sw": "Mahindi",
+    "en": "Maize"
+   },
+   "regions": [
+    "Region North"
+   ],
+   "stages": [
+    {
+     "id": "soil_preparation",
+     "order": 1,
+     "name": {
+      "sw": "Kutayarisha udongo",
+      "en": "Soil preparation"
+     },
+     "lessons": [
+      {
+       "id": "maize-soil_preparation-1",
+       "title": {
+        "sw": "Somo la mfano: Kutayarisha udongo",
+        "en": "Sample lesson: Soil preparation"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "planting",
+     "order": 2,
+     "name": {
+      "sw": "Kupanda",
+      "en": "Planting"
+     },
+     "lessons": [
+      {
+       "id": "maize-planting-1",
+       "title": {
+        "sw": "Somo la mfano: Kupanda",
+        "en": "Sample lesson: Planting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "ipm",
+     "order": 3,
+     "name": {
+      "sw": "Kudhibiti wadudu (IPM)",
+      "en": "Pest management (IPM)"
+     },
+     "lessons": [
+      {
+       "id": "maize-ipm-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti wadudu (IPM)",
+        "en": "Sample lesson: Pest management (IPM)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "managing_soil_acidity",
+     "order": 4,
+     "name": {
+      "sw": "Kudhibiti asidi ya udongo",
+      "en": "Managing soil acidity"
+     },
+     "lessons": [
+      {
+       "id": "maize-managing_soil_acidity-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti asidi ya udongo",
+        "en": "Sample lesson: Managing soil acidity"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "harvesting",
+     "order": 5,
+     "name": {
+      "sw": "Kuvuna",
+      "en": "Harvesting"
+     },
+     "lessons": [
+      {
+       "id": "maize-harvesting-1",
+       "title": {
+        "sw": "Somo la mfano: Kuvuna",
+        "en": "Sample lesson: Harvesting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    }
+   ],
+   "test": {
+    "id": "maize-test-1",
+    "questions": [
+     {
+      "id": "maize-q1",
+      "topic": "soil_preparation",
+      "text": {
+       "sw": "Swali la mfano 1 (Kutayarisha udongo). Chagua jibu A.",
+       "en": "Sample question 1 (Soil preparation). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "maize-q2",
+      "topic": "planting",
+      "text": {
+       "sw": "Swali la mfano 2 (Kupanda). Chagua jibu A.",
+       "en": "Sample question 2 (Planting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "maize-q3",
+      "topic": "ipm",
+      "text": {
+       "sw": "Swali la mfano 3 (Kudhibiti wadudu (IPM)). Chagua jibu A.",
+       "en": "Sample question 3 (Pest management (IPM)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "maize-q4",
+      "topic": "managing_soil_acidity",
+      "text": {
+       "sw": "Swali la mfano 4 (Kudhibiti asidi ya udongo). Chagua jibu A.",
+       "en": "Sample question 4 (Managing soil acidity). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "maize-q5",
+      "topic": "harvesting",
+      "text": {
+       "sw": "Swali la mfano 5 (Kuvuna). Chagua jibu A.",
+       "en": "Sample question 5 (Harvesting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "beans",
+   "name": {
+    "sw": "Maharagwe",
+    "en": "Beans"
+   },
+   "regions": [
+    "Region North"
+   ],
+   "stages": [
+    {
+     "id": "soil_preparation",
+     "order": 1,
+     "name": {
+      "sw": "Kutayarisha udongo",
+      "en": "Soil preparation"
+     },
+     "lessons": [
+      {
+       "id": "beans-soil_preparation-1",
+       "title": {
+        "sw": "Somo la mfano: Kutayarisha udongo",
+        "en": "Sample lesson: Soil preparation"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "planting",
+     "order": 2,
+     "name": {
+      "sw": "Kupanda",
+      "en": "Planting"
+     },
+     "lessons": [
+      {
+       "id": "beans-planting-1",
+       "title": {
+        "sw": "Somo la mfano: Kupanda",
+        "en": "Sample lesson: Planting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "ipm",
+     "order": 3,
+     "name": {
+      "sw": "Kudhibiti wadudu (IPM)",
+      "en": "Pest management (IPM)"
+     },
+     "lessons": [
+      {
+       "id": "beans-ipm-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti wadudu (IPM)",
+        "en": "Sample lesson: Pest management (IPM)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "managing_soil_acidity",
+     "order": 4,
+     "name": {
+      "sw": "Kudhibiti asidi ya udongo",
+      "en": "Managing soil acidity"
+     },
+     "lessons": [
+      {
+       "id": "beans-managing_soil_acidity-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti asidi ya udongo",
+        "en": "Sample lesson: Managing soil acidity"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "harvesting",
+     "order": 5,
+     "name": {
+      "sw": "Kuvuna",
+      "en": "Harvesting"
+     },
+     "lessons": [
+      {
+       "id": "beans-harvesting-1",
+       "title": {
+        "sw": "Somo la mfano: Kuvuna",
+        "en": "Sample lesson: Harvesting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    }
+   ],
+   "test": {
+    "id": "beans-test-1",
+    "questions": [
+     {
+      "id": "beans-q1",
+      "topic": "soil_preparation",
+      "text": {
+       "sw": "Swali la mfano 1 (Kutayarisha udongo). Chagua jibu A.",
+       "en": "Sample question 1 (Soil preparation). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "beans-q2",
+      "topic": "planting",
+      "text": {
+       "sw": "Swali la mfano 2 (Kupanda). Chagua jibu A.",
+       "en": "Sample question 2 (Planting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "beans-q3",
+      "topic": "ipm",
+      "text": {
+       "sw": "Swali la mfano 3 (Kudhibiti wadudu (IPM)). Chagua jibu A.",
+       "en": "Sample question 3 (Pest management (IPM)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "beans-q4",
+      "topic": "managing_soil_acidity",
+      "text": {
+       "sw": "Swali la mfano 4 (Kudhibiti asidi ya udongo). Chagua jibu A.",
+       "en": "Sample question 4 (Managing soil acidity). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "beans-q5",
+      "topic": "harvesting",
+      "text": {
+       "sw": "Swali la mfano 5 (Kuvuna). Chagua jibu A.",
+       "en": "Sample question 5 (Harvesting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "soyabean",
+   "name": {
+    "sw": "Soya",
+    "en": "Soyabean"
+   },
+   "regions": [
+    "Region North"
+   ],
+   "stages": [
+    {
+     "id": "soil_preparation",
+     "order": 1,
+     "name": {
+      "sw": "Kutayarisha udongo",
+      "en": "Soil preparation"
+     },
+     "lessons": [
+      {
+       "id": "soyabean-soil_preparation-1",
+       "title": {
+        "sw": "Somo la mfano: Kutayarisha udongo",
+        "en": "Sample lesson: Soil preparation"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "planting",
+     "order": 2,
+     "name": {
+      "sw": "Kupanda",
+      "en": "Planting"
+     },
+     "lessons": [
+      {
+       "id": "soyabean-planting-1",
+       "title": {
+        "sw": "Somo la mfano: Kupanda",
+        "en": "Sample lesson: Planting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "ipm",
+     "order": 3,
+     "name": {
+      "sw": "Kudhibiti wadudu (IPM)",
+      "en": "Pest management (IPM)"
+     },
+     "lessons": [
+      {
+       "id": "soyabean-ipm-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti wadudu (IPM)",
+        "en": "Sample lesson: Pest management (IPM)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "managing_soil_acidity",
+     "order": 4,
+     "name": {
+      "sw": "Kudhibiti asidi ya udongo",
+      "en": "Managing soil acidity"
+     },
+     "lessons": [
+      {
+       "id": "soyabean-managing_soil_acidity-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti asidi ya udongo",
+        "en": "Sample lesson: Managing soil acidity"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "harvesting",
+     "order": 5,
+     "name": {
+      "sw": "Kuvuna",
+      "en": "Harvesting"
+     },
+     "lessons": [
+      {
+       "id": "soyabean-harvesting-1",
+       "title": {
+        "sw": "Somo la mfano: Kuvuna",
+        "en": "Sample lesson: Harvesting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    }
+   ],
+   "test": {
+    "id": "soyabean-test-1",
+    "questions": [
+     {
+      "id": "soyabean-q1",
+      "topic": "soil_preparation",
+      "text": {
+       "sw": "Swali la mfano 1 (Kutayarisha udongo). Chagua jibu A.",
+       "en": "Sample question 1 (Soil preparation). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "soyabean-q2",
+      "topic": "planting",
+      "text": {
+       "sw": "Swali la mfano 2 (Kupanda). Chagua jibu A.",
+       "en": "Sample question 2 (Planting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "soyabean-q3",
+      "topic": "ipm",
+      "text": {
+       "sw": "Swali la mfano 3 (Kudhibiti wadudu (IPM)). Chagua jibu A.",
+       "en": "Sample question 3 (Pest management (IPM)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "soyabean-q4",
+      "topic": "managing_soil_acidity",
+      "text": {
+       "sw": "Swali la mfano 4 (Kudhibiti asidi ya udongo). Chagua jibu A.",
+       "en": "Sample question 4 (Managing soil acidity). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "soyabean-q5",
+      "topic": "harvesting",
+      "text": {
+       "sw": "Swali la mfano 5 (Kuvuna). Chagua jibu A.",
+       "en": "Sample question 5 (Harvesting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "sunflower",
+   "name": {
+    "sw": "Alizeti",
+    "en": "Sunflower"
+   },
+   "regions": [
+    "Region North"
+   ],
+   "stages": [
+    {
+     "id": "soil_preparation",
+     "order": 1,
+     "name": {
+      "sw": "Kutayarisha udongo",
+      "en": "Soil preparation"
+     },
+     "lessons": [
+      {
+       "id": "sunflower-soil_preparation-1",
+       "title": {
+        "sw": "Somo la mfano: Kutayarisha udongo",
+        "en": "Sample lesson: Soil preparation"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "planting",
+     "order": 2,
+     "name": {
+      "sw": "Kupanda",
+      "en": "Planting"
+     },
+     "lessons": [
+      {
+       "id": "sunflower-planting-1",
+       "title": {
+        "sw": "Somo la mfano: Kupanda",
+        "en": "Sample lesson: Planting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "ipm",
+     "order": 3,
+     "name": {
+      "sw": "Kudhibiti wadudu (IPM)",
+      "en": "Pest management (IPM)"
+     },
+     "lessons": [
+      {
+       "id": "sunflower-ipm-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti wadudu (IPM)",
+        "en": "Sample lesson: Pest management (IPM)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "managing_soil_acidity",
+     "order": 4,
+     "name": {
+      "sw": "Kudhibiti asidi ya udongo",
+      "en": "Managing soil acidity"
+     },
+     "lessons": [
+      {
+       "id": "sunflower-managing_soil_acidity-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti asidi ya udongo",
+        "en": "Sample lesson: Managing soil acidity"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "harvesting",
+     "order": 5,
+     "name": {
+      "sw": "Kuvuna",
+      "en": "Harvesting"
+     },
+     "lessons": [
+      {
+       "id": "sunflower-harvesting-1",
+       "title": {
+        "sw": "Somo la mfano: Kuvuna",
+        "en": "Sample lesson: Harvesting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    }
+   ],
+   "test": {
+    "id": "sunflower-test-1",
+    "questions": [
+     {
+      "id": "sunflower-q1",
+      "topic": "soil_preparation",
+      "text": {
+       "sw": "Swali la mfano 1 (Kutayarisha udongo). Chagua jibu A.",
+       "en": "Sample question 1 (Soil preparation). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "sunflower-q2",
+      "topic": "planting",
+      "text": {
+       "sw": "Swali la mfano 2 (Kupanda). Chagua jibu A.",
+       "en": "Sample question 2 (Planting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "sunflower-q3",
+      "topic": "ipm",
+      "text": {
+       "sw": "Swali la mfano 3 (Kudhibiti wadudu (IPM)). Chagua jibu A.",
+       "en": "Sample question 3 (Pest management (IPM)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "sunflower-q4",
+      "topic": "managing_soil_acidity",
+      "text": {
+       "sw": "Swali la mfano 4 (Kudhibiti asidi ya udongo). Chagua jibu A.",
+       "en": "Sample question 4 (Managing soil acidity). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "sunflower-q5",
+      "topic": "harvesting",
+      "text": {
+       "sw": "Swali la mfano 5 (Kuvuna). Chagua jibu A.",
+       "en": "Sample question 5 (Harvesting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "chia",
+   "name": {
+    "sw": "Chia",
+    "en": "Chia"
+   },
+   "regions": [
+    "Region South"
+   ],
+   "stages": [
+    {
+     "id": "soil_preparation",
+     "order": 1,
+     "name": {
+      "sw": "Kutayarisha udongo",
+      "en": "Soil preparation"
+     },
+     "lessons": [
+      {
+       "id": "chia-soil_preparation-1",
+       "title": {
+        "sw": "Somo la mfano: Kutayarisha udongo",
+        "en": "Sample lesson: Soil preparation"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "planting",
+     "order": 2,
+     "name": {
+      "sw": "Kupanda",
+      "en": "Planting"
+     },
+     "lessons": [
+      {
+       "id": "chia-planting-1",
+       "title": {
+        "sw": "Somo la mfano: Kupanda",
+        "en": "Sample lesson: Planting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "ipm",
+     "order": 3,
+     "name": {
+      "sw": "Kudhibiti wadudu (IPM)",
+      "en": "Pest management (IPM)"
+     },
+     "lessons": [
+      {
+       "id": "chia-ipm-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti wadudu (IPM)",
+        "en": "Sample lesson: Pest management (IPM)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "managing_soil_acidity",
+     "order": 4,
+     "name": {
+      "sw": "Kudhibiti asidi ya udongo",
+      "en": "Managing soil acidity"
+     },
+     "lessons": [
+      {
+       "id": "chia-managing_soil_acidity-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti asidi ya udongo",
+        "en": "Sample lesson: Managing soil acidity"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "harvesting",
+     "order": 5,
+     "name": {
+      "sw": "Kuvuna",
+      "en": "Harvesting"
+     },
+     "lessons": [
+      {
+       "id": "chia-harvesting-1",
+       "title": {
+        "sw": "Somo la mfano: Kuvuna",
+        "en": "Sample lesson: Harvesting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    }
+   ],
+   "test": {
+    "id": "chia-test-1",
+    "questions": [
+     {
+      "id": "chia-q1",
+      "topic": "soil_preparation",
+      "text": {
+       "sw": "Swali la mfano 1 (Kutayarisha udongo). Chagua jibu A.",
+       "en": "Sample question 1 (Soil preparation). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chia-q2",
+      "topic": "planting",
+      "text": {
+       "sw": "Swali la mfano 2 (Kupanda). Chagua jibu A.",
+       "en": "Sample question 2 (Planting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chia-q3",
+      "topic": "ipm",
+      "text": {
+       "sw": "Swali la mfano 3 (Kudhibiti wadudu (IPM)). Chagua jibu A.",
+       "en": "Sample question 3 (Pest management (IPM)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chia-q4",
+      "topic": "managing_soil_acidity",
+      "text": {
+       "sw": "Swali la mfano 4 (Kudhibiti asidi ya udongo). Chagua jibu A.",
+       "en": "Sample question 4 (Managing soil acidity). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chia-q5",
+      "topic": "harvesting",
+      "text": {
+       "sw": "Swali la mfano 5 (Kuvuna). Chagua jibu A.",
+       "en": "Sample question 5 (Harvesting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "groundnuts",
+   "name": {
+    "sw": "Karanga",
+    "en": "Groundnuts"
+   },
+   "regions": [
+    "Region South"
+   ],
+   "stages": [
+    {
+     "id": "soil_preparation",
+     "order": 1,
+     "name": {
+      "sw": "Kutayarisha udongo",
+      "en": "Soil preparation"
+     },
+     "lessons": [
+      {
+       "id": "groundnuts-soil_preparation-1",
+       "title": {
+        "sw": "Somo la mfano: Kutayarisha udongo",
+        "en": "Sample lesson: Soil preparation"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "planting",
+     "order": 2,
+     "name": {
+      "sw": "Kupanda",
+      "en": "Planting"
+     },
+     "lessons": [
+      {
+       "id": "groundnuts-planting-1",
+       "title": {
+        "sw": "Somo la mfano: Kupanda",
+        "en": "Sample lesson: Planting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "ipm",
+     "order": 3,
+     "name": {
+      "sw": "Kudhibiti wadudu (IPM)",
+      "en": "Pest management (IPM)"
+     },
+     "lessons": [
+      {
+       "id": "groundnuts-ipm-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti wadudu (IPM)",
+        "en": "Sample lesson: Pest management (IPM)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "managing_soil_acidity",
+     "order": 4,
+     "name": {
+      "sw": "Kudhibiti asidi ya udongo",
+      "en": "Managing soil acidity"
+     },
+     "lessons": [
+      {
+       "id": "groundnuts-managing_soil_acidity-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti asidi ya udongo",
+        "en": "Sample lesson: Managing soil acidity"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "harvesting",
+     "order": 5,
+     "name": {
+      "sw": "Kuvuna",
+      "en": "Harvesting"
+     },
+     "lessons": [
+      {
+       "id": "groundnuts-harvesting-1",
+       "title": {
+        "sw": "Somo la mfano: Kuvuna",
+        "en": "Sample lesson: Harvesting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    }
+   ],
+   "test": {
+    "id": "groundnuts-test-1",
+    "questions": [
+     {
+      "id": "groundnuts-q1",
+      "topic": "soil_preparation",
+      "text": {
+       "sw": "Swali la mfano 1 (Kutayarisha udongo). Chagua jibu A.",
+       "en": "Sample question 1 (Soil preparation). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "groundnuts-q2",
+      "topic": "planting",
+      "text": {
+       "sw": "Swali la mfano 2 (Kupanda). Chagua jibu A.",
+       "en": "Sample question 2 (Planting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "groundnuts-q3",
+      "topic": "ipm",
+      "text": {
+       "sw": "Swali la mfano 3 (Kudhibiti wadudu (IPM)). Chagua jibu A.",
+       "en": "Sample question 3 (Pest management (IPM)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "groundnuts-q4",
+      "topic": "managing_soil_acidity",
+      "text": {
+       "sw": "Swali la mfano 4 (Kudhibiti asidi ya udongo). Chagua jibu A.",
+       "en": "Sample question 4 (Managing soil acidity). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "groundnuts-q5",
+      "topic": "harvesting",
+      "text": {
+       "sw": "Swali la mfano 5 (Kuvuna). Chagua jibu A.",
+       "en": "Sample question 5 (Harvesting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "chilli",
+   "name": {
+    "sw": "Pilipili",
+    "en": "Chilli"
+   },
+   "regions": [
+    "Region South",
+    "Region North"
+   ],
+   "stages": [
+    {
+     "id": "soil_preparation",
+     "order": 1,
+     "name": {
+      "sw": "Kutayarisha udongo",
+      "en": "Soil preparation"
+     },
+     "lessons": [
+      {
+       "id": "chilli-soil_preparation-1",
+       "title": {
+        "sw": "Somo la mfano: Kutayarisha udongo",
+        "en": "Sample lesson: Soil preparation"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "planting",
+     "order": 2,
+     "name": {
+      "sw": "Kupanda",
+      "en": "Planting"
+     },
+     "lessons": [
+      {
+       "id": "chilli-planting-1",
+       "title": {
+        "sw": "Somo la mfano: Kupanda",
+        "en": "Sample lesson: Planting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "ipm",
+     "order": 3,
+     "name": {
+      "sw": "Kudhibiti wadudu (IPM)",
+      "en": "Pest management (IPM)"
+     },
+     "lessons": [
+      {
+       "id": "chilli-ipm-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti wadudu (IPM)",
+        "en": "Sample lesson: Pest management (IPM)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "managing_soil_acidity",
+     "order": 4,
+     "name": {
+      "sw": "Kudhibiti asidi ya udongo",
+      "en": "Managing soil acidity"
+     },
+     "lessons": [
+      {
+       "id": "chilli-managing_soil_acidity-1",
+       "title": {
+        "sw": "Somo la mfano: Kudhibiti asidi ya udongo",
+        "en": "Sample lesson: Managing soil acidity"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "harvesting",
+     "order": 5,
+     "name": {
+      "sw": "Kuvuna",
+      "en": "Harvesting"
+     },
+     "lessons": [
+      {
+       "id": "chilli-harvesting-1",
+       "title": {
+        "sw": "Somo la mfano: Kuvuna",
+        "en": "Sample lesson: Harvesting"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    },
+    {
+     "id": "drying",
+     "order": 6,
+     "name": {
+      "sw": "Kukausha (mfano wa hatua ya ziada)",
+      "en": "Drying (example of an extra stage)"
+     },
+     "lessons": [
+      {
+       "id": "chilli-drying-1",
+       "title": {
+        "sw": "Somo la mfano: Kukausha (mfano wa hatua ya ziada)",
+        "en": "Sample lesson: Drying (example of an extra stage)"
+       },
+       "body": {
+        "sw": "[KISHIKILIA NAFASI] Maudhui halisi ya somo yatatoka kwenye mfumo wa mafunzo baada ya kuidhinishwa.",
+        "en": "[PLACEHOLDER] Real lesson content will come from the learning system once approved."
+       },
+       "minutes": 5
+      }
+     ]
+    }
+   ],
+   "test": {
+    "id": "chilli-test-1",
+    "questions": [
+     {
+      "id": "chilli-q1",
+      "topic": "soil_preparation",
+      "text": {
+       "sw": "Swali la mfano 1 (Kutayarisha udongo). Chagua jibu A.",
+       "en": "Sample question 1 (Soil preparation). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chilli-q2",
+      "topic": "planting",
+      "text": {
+       "sw": "Swali la mfano 2 (Kupanda). Chagua jibu A.",
+       "en": "Sample question 2 (Planting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chilli-q3",
+      "topic": "ipm",
+      "text": {
+       "sw": "Swali la mfano 3 (Kudhibiti wadudu (IPM)). Chagua jibu A.",
+       "en": "Sample question 3 (Pest management (IPM)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chilli-q4",
+      "topic": "managing_soil_acidity",
+      "text": {
+       "sw": "Swali la mfano 4 (Kudhibiti asidi ya udongo). Chagua jibu A.",
+       "en": "Sample question 4 (Managing soil acidity). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chilli-q5",
+      "topic": "harvesting",
+      "text": {
+       "sw": "Swali la mfano 5 (Kuvuna). Chagua jibu A.",
+       "en": "Sample question 5 (Harvesting). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "id": "chilli-q6",
+      "topic": "drying",
+      "text": {
+       "sw": "Swali la mfano 6 (Kukausha (mfano wa hatua ya ziada)). Chagua jibu A.",
+       "en": "Sample question 6 (Drying (example of an extra stage)). Choose answer A."
+      },
+      "options": [
+       {
+        "sw": "Jibu A",
+        "en": "Answer A"
+       },
+       {
+        "sw": "Jibu B",
+        "en": "Answer B"
+       },
+       {
+        "sw": "Jibu C",
+        "en": "Answer C"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  }
+ ]
+}

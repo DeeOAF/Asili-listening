@@ -1,0 +1,17 @@
+{
+  "_label": "FICTIONAL FIXTURE farmers. Names and numbers are made up.",
+  "members": [
+    { "id": "m-101", "groupId": "grp-001", "name": "Mkulima Moja", "phone": "0711000101", "crops": [{ "crop": "maize", "variety": "Sample variety A", "acres": 1.5, "stage": "planting" }], "visits": 2, "lastVisitDaysAgo": 6, "repaidPct": 72 },
+    { "id": "m-102", "groupId": "grp-001", "name": "Mkulima Mbili", "phone": "0711000102", "crops": [{ "crop": "maize", "variety": "Sample variety B", "acres": 1, "stage": "ipm" }, { "crop": "beans", "variety": "Sample variety C", "acres": 0.5, "stage": "planting" }], "visits": 1, "lastVisitDaysAgo": 21, "repaidPct": 55 },
+    { "id": "m-103", "groupId": "grp-001", "name": "Mkulima Tatu", "phone": "0711000103", "crops": [{ "crop": "maize", "variety": "Sample variety A", "acres": 2, "stage": "soil_preparation" }], "visits": 0, "lastVisitDaysAgo": 45, "repaidPct": 20 },
+    { "id": "m-104", "groupId": "grp-001", "name": "Mkulima Nne", "phone": "0711000104", "crops": [{ "crop": "soyabean", "variety": "", "acres": 1, "stage": "planting" }], "visits": 2, "lastVisitDaysAgo": 10, "repaidPct": 90 },
+    { "id": "m-105", "groupId": "grp-001", "name": "Mkulima Tano", "phone": "0711000105", "crops": [{ "crop": "sunflower", "variety": "", "acres": 0.75, "stage": "ipm" }], "visits": 1, "lastVisitDaysAgo": 34, "repaidPct": 48 },
+    { "id": "m-106", "groupId": "grp-001", "name": "Mkulima Sita", "phone": "0711000106", "crops": [{ "crop": "chilli", "variety": "Sample variety D", "acres": 0.5, "stage": "harvesting" }], "visits": 3, "lastVisitDaysAgo": 3, "repaidPct": 100 },
+    { "id": "m-107", "groupId": "grp-001", "name": "Mkulima Saba", "phone": "0711000107", "crops": [{ "crop": "maize", "variety": "Sample variety B", "acres": 1.25, "stage": "planting" }], "visits": 2, "lastVisitDaysAgo": 14, "repaidPct": 66 },
+    { "id": "m-108", "groupId": "grp-001", "name": "Mkulima Nane", "phone": "0711000108", "crops": [{ "crop": "beans", "variety": "Sample variety C", "acres": 1, "stage": "managing_soil_acidity" }], "visits": 1, "lastVisitDaysAgo": 18, "repaidPct": 61 },
+    { "id": "m-201", "groupId": "grp-002", "name": "Mkulima Tisa", "phone": "0711000201", "crops": [{ "crop": "maize", "variety": "Sample variety A", "acres": 1, "stage": "planting" }], "visits": 1, "lastVisitDaysAgo": 12, "repaidPct": 70 },
+    { "id": "m-202", "groupId": "grp-002", "name": "Mkulima Kumi", "phone": "0711000202", "crops": [{ "crop": "beans", "variety": "", "acres": 0.5, "stage": "planting" }], "visits": 0, "lastVisitDaysAgo": 50, "repaidPct": 15 },
+    { "id": "m-301", "groupId": "grp-003", "name": "Mkulima Kumi na Moja", "phone": "0711000301", "crops": [{ "crop": "chilli", "variety": "Sample variety D", "acres": 1, "stage": "ipm" }], "visits": 2, "lastVisitDaysAgo": 8, "repaidPct": 80 },
+    { "id": "m-302", "groupId": "grp-003", "name": "Mkulima Kumi na Mbili", "phone": "0711000302", "crops": [{ "crop": "groundnuts", "variety": "", "acres": 1.5, "stage": "planting" }], "visits": 1, "lastVisitDaysAgo": 25, "repaidPct": 52 }
+  ]
+}

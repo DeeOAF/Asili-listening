@@ -1,0 +1,17 @@
+{
+  "_label": "FICTIONAL FIXTURE. Every name, phone number and code here is made up for local development.",
+  "tas": [
+    { "id": "ta-01", "name": "TA Sample One" },
+    { "id": "ta-02", "name": "TA Sample Two" }
+  ],
+  "groups": [
+    { "id": "grp-001", "name": "Kikundi cha Mfano A", "region": "Region North", "glId": "gl-001" },
+    { "id": "grp-002", "name": "Kikundi cha Mfano B", "region": "Region North", "glId": "gl-002" },
+    { "id": "grp-003", "name": "Kikundi cha Mfano C", "region": "Region South", "glId": "gl-003" }
+  ],
+  "gls": [
+    { "id": "gl-001", "name": "Neema Mfano", "phone": "0700000001", "pin": "1234", "arm": "gl_tool_a", "taId": "ta-01", "groupId": "grp-001", "status": "active", "activationCode": "111111" },
+    { "id": "gl-002", "name": "Baraka Mfano", "phone": "0700000002", "pin": "2345", "arm": "gl_tool_b", "taId": "ta-01", "groupId": "grp-002", "status": "active", "activationCode": "222222" },
+    { "id": "gl-003", "name": "Zawadi Mfano", "phone": "0700000003", "pin": "3456", "arm": "gl_tool_a", "taId": "ta-02", "groupId": "grp-003", "status": "active", "activationCode": "333333" }
+  ]
+}

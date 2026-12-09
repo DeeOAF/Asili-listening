@@ -1,0 +1,11 @@
+{
+  "_note": "Evidence rule per task type (AC8.4, TO CONFIRM). Values: none | photo | note | photo_or_note. Default for unknown types is 'none'.",
+  "default": "none",
+  "types": {
+    "farm_visit": { "evidence": "none" },
+    "group_meeting": { "evidence": "none" },
+    "repayment_followup": { "evidence": "none" },
+    "demo_plot_photo": { "evidence": "photo" },
+    "training_session": { "evidence": "photo_or_note" }
+  }
+}

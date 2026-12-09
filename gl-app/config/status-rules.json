@@ -1,0 +1,15 @@
+{
+  "_note": "PLACEHOLDER rules (AC4.5, TO CONFIRM). Evaluated top to bottom; the first rule whose conditions ALL match wins. Ops: lt, lte, gt, gte, eq, in.",
+  "rules": [
+    { "status": "needs_visit", "any": [
+      { "field": "daysSinceVisit", "op": "gt", "value": 30 },
+      { "field": "repaidPct", "op": "lt", "value": 30 }
+    ] },
+    { "status": "watch", "any": [
+      { "field": "visitsBehind", "op": "gte", "value": 1 },
+      { "field": "repaidPct", "op": "lt", "value": 60 }
+    ] }
+  ],
+  "default": "on_track",
+  "colours": { "on_track": "#2B7F68", "watch": "#E8B757", "needs_visit": "#CF482B" }
+}

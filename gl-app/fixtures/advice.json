@@ -1,0 +1,71 @@
+{
+ "_label": "PLACEHOLDER approved-advice fixture for the mock AdviceService. Not real advice.",
+ "contentVersion": "fixture-advice-0.1",
+ "entries": {
+  "maize": {
+   "confidence": 0.9,
+   "diagnosis": {
+    "sw": "[KISHIKILIA NAFASI] Utambuzi wa mfano kwa mahindi.",
+    "en": "[PLACEHOLDER] Sample diagnosis for maize."
+   },
+   "steps": [
+    {
+     "sw": "[KISHIKILIA NAFASI] Hatua ya mfano 1.",
+     "en": "[PLACEHOLDER] Sample step 1."
+    },
+    {
+     "sw": "[KISHIKILIA NAFASI] Hatua ya mfano 2.",
+     "en": "[PLACEHOLDER] Sample step 2."
+    }
+   ]
+  },
+  "beans": {
+   "confidence": 0.85,
+   "diagnosis": {
+    "sw": "[KISHIKILIA NAFASI] Utambuzi wa mfano kwa maharagwe.",
+    "en": "[PLACEHOLDER] Sample diagnosis for beans."
+   },
+   "steps": [
+    {
+     "sw": "[KISHIKILIA NAFASI] Hatua ya mfano 1.",
+     "en": "[PLACEHOLDER] Sample step 1."
+    }
+   ]
+  },
+  "chilli": {
+   "confidence": 0.8,
+   "diagnosis": {
+    "sw": "[KISHIKILIA NAFASI] Utambuzi wa mfano kwa pilipili.",
+    "en": "[PLACEHOLDER] Sample diagnosis for chilli."
+   },
+   "steps": [
+    {
+     "sw": "[KISHIKILIA NAFASI] Hatua ya mfano 1.",
+     "en": "[PLACEHOLDER] Sample step 1."
+    }
+   ]
+  },
+  "sunflower": {
+   "confidence": 0.4,
+   "diagnosis": {
+    "sw": "[KISHIKILIA NAFASI] Uhakika mdogo.",
+    "en": "[PLACEHOLDER] Low confidence."
+   },
+   "steps": []
+  }
+ },
+ "suggestedQuestions": [
+  {
+   "sw": "Majani yanageuka manjano, nifanye nini?",
+   "en": "Leaves are turning yellow, what should I do?"
+  },
+  {
+   "sw": "Ni wakati gani mzuri wa kupanda?",
+   "en": "When is a good time to plant?"
+  },
+  {
+   "sw": "Nimeona wadudu shambani.",
+   "en": "I have seen pests in the field."
+  }
+ ]
+}

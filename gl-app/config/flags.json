@@ -1,0 +1,9 @@
+{
+  "_note": "Feature flag defaults. Admin can override per deployment (admin CLI or demo controls). Overrides reach devices on next sync.",
+  "ai_advice_enabled": false,
+  "msaidizi_read_aloud": false,
+  "keep_voice_audio": true,
+  "log_contact_attempts": true,
+  "yield_estimate_enabled": true,
+  "demo_controls": true
+}
